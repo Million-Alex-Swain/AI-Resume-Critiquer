@@ -1,56 +1,42 @@
-📃 AI Resume Critiquer
+# 📃 AI Resume Critiquer
 
-An AI-powered web application built with Streamlit and Groq (llama-3.3-70b-versatile) that reviews your resume and provides structured, constructive feedback tailored to your target job role.
+Upload your resume and get instant, helpful feedback from AI to help you land your next job!
 
-✨ Features
+👉 **Try the live app here:** [AI Resume Critiquer](https://airesumecritiquer0.streamlit.app/)
 
-• Multi-Format Upload: Supports both PDF (.pdf) and Plain Text (.txt) resumes.
-• Role-Specific Feedback: Optionally enter a target job title to receive customized recommendations.
-• Comprehensive Analysis: Evaluates content clarity, impact, skills presentation, and experience descriptions.
-• Fast AI Inference: Powered by Groq's ultra-fast LLM API.
+---
 
-🛠️ Tech Stack
+## 🤔 What does this app do?
+Writing a great resume is hard. This app acts like an expert HR reviewer—you simply upload your resume, optionally type in the job you are applying for, and the AI gives you clear suggestions on how to make it better.
 
-• Frontend: Streamlit
-• LLM API: Groq API via the openai Python SDK
-• PDF Parsing: PyPDF2
-• Environment Management: python-dotenv
+## ✨ What you get
+* **Easy Upload:** Works with `.pdf` and `.txt` resume files.
+* **Custom Feedback:** Add a job title (like *Software Engineer* or *Marketing Intern*) to get tips tailored specifically to that role.
+* **Clear Advice:** The AI checks your resume for:
+  * How clear and strong your writing is
+  * How well you show off your skills
+  * How to improve your work experience descriptions
+  * Specific changes you can make right away
 
-🚀 Getting Started
+## 🚀 How to use it
+1. Open the [live app link](https://airesumecritiquer0.streamlit.app/).
+2. Upload your resume file (PDF or TXT).
+3. *(Optional)* Type in the job role you are targeting.
+4. Click **Analyze Resume** and read your feedback!
 
+---
 
-1. Clone the Repository
+## 🛠️ Built With
+* **Python** – The programming language behind the app
+* **Streamlit** – Turns the Python code into a clean web app
+* **Groq AI (Llama 3.3)** – The AI brain that reads and reviews your resume
 
-bash
-git clone https://github.com/your-username/ai-resume-critiquer.git
-cd ai-resume-critiquer
-Use code with caution.
+---
 
-2. Install Dependencies
+## 💻 How to run it on your own computer
+If you want to run or edit this project yourself:
 
-bash
-python -m pip install streamlit PyPDF2 openai python-dotenv
-Use code with caution.
-
-3. Configure Your Environment Variables
-
-Create a .env file in the root directory of the project and add your Groq API key:
-env
-GROQ_API_KEY=your_groq_api_key_here
-Use code with caution.
-(You can generate a free API key from the Groq Console.)
-
-4. Run the Application
-
-bash
-python -m streamlit run main.py
-Use code with caution.
-
-📁 Project Structure
-
-Show Code
-Download diagram SVG
-
-🔒 Security Note
-
-Make sure .env is listed in your .gitignore file so your API key is never uploaded to a public repository.
+1. **Download the project** from GitHub.
+2. **Install the required tools** by opening your terminal and running:
+   ```bash
+   pip install streamlit PyPDF2 openai python-dotenv
